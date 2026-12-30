@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-song-stems"
+description = "Split a song into vocals, drums, bass and other with Stem Fission (Meta, MIT)"
+version = "0.1.0"
+license = { file = "LICENSE" }
+# torch and torchaudio come with ComfyUI. They are not listed, so that installing this pack never replaces them.
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/b2renger/ComfyUI-Song-Stems"
